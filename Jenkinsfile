@@ -13,8 +13,7 @@ pipeline {
             steps {
                 sh '''
                     echo "Copiando archivos al directorio de Apache..."
-
-                    cp -r ./* /deploy/
+                    cp -a . /deploy
                 '''
             }
         }
